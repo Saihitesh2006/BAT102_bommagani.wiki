@@ -1,27 +1,27 @@
-#Project 0. Evolution of databases names and impact on database availability
+#Project 1. Evolution of databases creations and discontinuations
 ## Research Aim:
-Understand the evolution of database names and the impact of the database name on the database availability.
+Understand the evolution from 1995 to now of databases creations and discontinuations.
 ## Research questions:
 
-1. What is the evolution over time of the number of databases with a pun as a name?
+1.  What is the evolution over time of the number of new databases published each year?
 
-**Hypothesis** : Over time, puns have been used more in database names because of a growing trend in the tech and academic circles for names to be more casual or funny.
+**Hypothesis** :  The number of new databases published each year will show an increasing trend over time, reflecting the growing reliance on data sharing and open-access resources in biological sciences.
 
 **Methods** : Number of Databases published every year with a pun name vs a normal name
 
 **Potential visualizations**: barchat
 
-2. How many databases with a very high number of citations (more than 100 citations), medium number of citations (100-25) or few citations (less than 25) have a pun as a name?
+2. What is the evolution over time of the number of databases discontinued each year?
 
-**Hypothesis**: Databases with pun names are cited less frequently on average, as they may be perceived as less formal or scholarly.
+**Hypothesis**: The number of databases discontinued each year will also increase over time, driven by challenges in maintaining older databases and shifts in research priorities.
 
 **Methods** : Compare the number of pun-named vs. non-pun-named databases in each citation category.
 
 **Potential visualizations**: boxplot or historgram
 
-3. What is the proportion of available/unavailable databases with pun as name?
+3.NAR requires published databases to be maintained for at least 5 years after publication. For databases that are currently discontinued, how long did these databases were available?
 
-**Hypothesis**: Databases with pun names are more likely to become unavailable over time, as they may not be viewed as seriously by maintainers or users.
+**Hypothesis**:Most discontinued databases will meet or exceed the NAR’s 5-year maintenance requirement, but a notable proportion will fall short due to funding limitations, technological obsolescence, or changes in research needs.
 
 **Methods**: Calculate the proportion of available and unavailable databases for both pun-named and non-pun-named databases.
 
